@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thiago & Emelly 💗</title>
+<style>
+  :root{
+    --bg1:#0b0b0e;
+    --bg2:#1b0f17;
+    --accent:#ff4fa3;
+    --light:#ffd6ec;
+  }
+  body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(145deg,var(--bg1),var(--bg2));
+    color:white;
+    overflow-x:hidden;
+  }
+  header{
+    text-align:center;
+    padding:60px 20px;
+  }
+  header h1{
+    font-size:3.2rem;
+    color:var(--accent);
+    animation:glow 3s ease-in-out infinite;
+  }
+  @keyframes glow{
+    0%{text-shadow:0 0 6px var(--accent);} 
+    50%{text-shadow:0 0 14px var(--accent);} 
+    100%{text-shadow:0 0 6px var(--accent);} 
+  }
+  .container{
+    max-width:1200px;
+    margin:auto;
+    padding:30px;
+    display:flex;
+    gap:40px;
+    align-items:center;
+  }
+  .text-box{
+    flex:1;
+    font-size:1.1rem;
+    line-height:1.7;
+    animation:fadeIn 2s ease;
+  }
+  @keyframes fadeIn{
+    from{opacity:0;transform:translateY(20px);} 
+    to{opacity:1;transform:translateY(0);} 
+  }
+  .photo-box{
+    flex:1;
+    background:#0003;
+    padding:15px;
+    border-radius:20px;
+    box-shadow:0 0 25px #0007;
+    animation:float 6s ease-in-out infinite;
+  }
+  @keyframes float{
+    0%{transform:translateY(0);} 
+    50%{transform:translateY(-12px);} 
+    100%{transform:translateY(0);} 
+  }
+  .photo-box img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 0 15px #ff4fa355;
+  }
+  .heart-btn{
+    margin-top:25px;
+    padding:14px 30px;
+    background:var(--accent);
+    border:none;
+    color:white;
+    border-radius:40px;
+    font-size:1.1rem;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 0 18px #ff4fa355;
+  }
+  .heart-btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 22px #ff4fa3aa;
+  }
+  /* Modal */
+  .modal{
+    display:none;
+    position:fixed;
+    top:0;left:0;
+    width:100%;height:100%;
+    background:#000000cc;
+    backdrop-filter:blur(4px);
+    justify-content:center;
+    align-items:center;
+  }
+  .modal-content{
+    background:var(--bg2);
+    padding:40px;
+    max-width:600px;
+    border-radius:20px;
+    box-shadow:0 0 20px #ff4fa355;
+    text-align:center;
+    animation:pop .5s ease;
+  }
+  @keyframes pop{
+    from{transform:scale(0.5);opacity:0;} 
+    to{transform:scale(1);opacity:1;} 
+  }
+  .close{
+    cursor:pointer;
+    font-size:1.8rem;
+    margin-top:10px;
+    color:var(--accent);
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Thiago 💗 Emelly</h1>
+  <p style="font-size:1.2rem;opacity:.8;">Um amor guiado por Deus, iluminado pela fé e guardado no coração.</p>
+</header>
+<div class="container">
+  <div class="text-box">
+    <h2 style="color:var(--light);">Para você, Emelly…</h2>
+    <p>Eu te amo de um jeito que nem consigo explicar. Cada detalhe seu, cada sorriso, cada conversa — tudo em você me aproxima mais de Deus e me faz acreditar que o amor verdadeiro existe, vive e cresce todos os dias.</p>
+    <p>Você é meu presente, minha calmaria e a parte mais bonita da minha história. Que Deus continue sendo o centro de tudo que construímos juntos.</p>
+    <p style="margin-top:20px;color:var(--accent);font-weight:bold;">“O amor é paciente, o amor é bondoso... tudo sofre, tudo crê, tudo espera, tudo suporta.”<br>— 1 Coríntios 13:4-7</p>
+    <button class="heart-btn" onclick="openModal()">❤️ Abrir Surpresa</button>
+  </div>
+  <div class="photo-box">
+    <!-- foto.jpg.jpg -->
+    <img src="foto.jpg.jpg.jpg" alt="foto.jpg.jpg.jpg">
+  </div>
+</div>
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h2 style="color:var(--accent);">Minha Promessa</h2>
+    <p>Eu prometo te amar, te respeitar, te apoiar e te escolher todos os dias da minha vida. Você é minha resposta de oração, minha melhor amiga e a mulher que peço a Deus para ter ao meu lado para sempre.</p>
+    <span class="close" onclick="closeModal()">Fechar ✖</span>
+  </div>
+</div>
+<script>
+function openModal(){document.getElementById('modal').style.display='flex';}
+function closeModal(){document.getElementById('modal').style.display='none';}
+</script>
+</body>
+</html>
